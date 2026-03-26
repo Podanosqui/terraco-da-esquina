@@ -2,12 +2,12 @@ import Image from "next/image"
 import { Info } from "lucide-react"
 
 const INSTA_IMAGES = [
-  { src: "/images/insta-1.png", alt: "Coquetel artesanal" },
-  { src: "/images/insta-2.png", alt: "Aperitivos da casa" },
-  { src: "/images/insta-3.png", alt: "Música ao vivo" },
-  { src: "/images/insta-4.png", alt: "Vinhos e boas conversas" },
-  { src: "/images/insta-5.png", alt: "Pratos autorais" },
-  { src: "/images/insta-6.png", alt: "Terraço à noite" },
+  { src: "/images/insta-1.png", alt: "" },
+  { src: "/images/insta-2.png", alt: "" },
+  { src: "/images/insta-3.png", alt: "" },
+  { src: "/images/insta-4.png", alt: "" },
+  { src: "/images/insta-5.png", alt: "" },
+  { src: "/images/insta-6.png", alt: "" },
 ]
 
 export function InfoSection() {
